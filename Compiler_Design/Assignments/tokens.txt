@@ -1,0 +1,28 @@
+Proper Noun: The
+Word: cat
+Word: sits
+Preposition: on
+Article: the
+Word: mat
+Punctuation: .
+Proper Noun: He
+Verb (to be): was
+Word: happy
+Conjunction: because
+Pronoun: it
+Verb (to be): was
+Word: sunny
+Punctuation: .
+Proper Noun: She
+Verb: has
+Article: a
+Word: book
+Punctuation: ,
+Conjunction: and
+Pronoun: they
+Word: read
+Word: together
+Punctuation: .
+Quoted Text: "Learning is fun!"
+
+Total Lines: 5

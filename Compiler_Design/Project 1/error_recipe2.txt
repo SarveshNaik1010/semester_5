@@ -1,0 +1,7 @@
+Recipe "Pancakes"
+Ingredients
+  "Flour" : 200
+  "Milk" : 300 ml
+Steps
+  "Mix ingredients"
+  "Cook on pan"

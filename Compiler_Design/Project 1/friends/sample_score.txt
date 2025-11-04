@@ -1,0 +1,10 @@
+TimeSig 4/4
+KeySig C dfghdofhgodhfgohdfg
+Dynamics mf
+Note C 1/4
+Note D 1/4
+Note E 1/4
+Rest 1/4
+Chord [ Note C 1/4 Note E 1/4 Note G 1/4 ]
+Articulation staccato
+Note F 1/2

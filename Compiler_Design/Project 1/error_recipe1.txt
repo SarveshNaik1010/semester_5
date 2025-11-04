@@ -1,0 +1,5 @@
+Recipe "Chocolate Cake"
+Ingredients
+  "Flour" : 200 g
+  "Sugar" : 100 g
+  "Butter" : 50 g

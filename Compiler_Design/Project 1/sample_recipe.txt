@@ -1,0 +1,12 @@
+Recipe 
+  "Cake"
+Ingredients
+  "Pasta" : 200 g
+  "Salt" : 1 tsp
+  "Water" : 1 litre
+     "face": 3 g
+Steps
+  "Boil water"
+  "Add pasta"
+  "Cook for 10 minutes"
+  "Drain and serve"

@@ -1,0 +1,6 @@
+1. Hyderabad
+2. Etanagar
+3. Dispur
+4. Patna
+5. Raipur
+6. NEW_CAPITAL

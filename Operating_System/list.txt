@@ -1,0 +1,4 @@
+total 80
+-rw-r--r--  1 sarveshmac  staff  16446 17 Jul 11:02 datefile.txt
+-rw-r--r--  1 sarveshmac  staff      0 17 Jul 11:43 list.txt
+-rw-r--r--  1 sarveshmac  staff  16446 17 Jul 11:07 ourdate.txt
